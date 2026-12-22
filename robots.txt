@@ -1,0 +1,4 @@
+# Páginas públicas de privacidade e suporte dos sete aplicativos.
+# Indexação permitida: as lojas e os usuários precisam encontrar estas páginas.
+User-agent: *
+Allow: /
